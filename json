@@ -1,0 +1,91 @@
+{
+  "shoppingList": {
+    "groceries": [
+      { "item": "Apples", "quantity": 3, "unit": "lbs" },
+      { "item": "Grapes", "quantity": 2, "unit": "lbs" },
+      { "item": "Bread", "quantity": 2, "unit": "loaves" },
+      { "item": "Milk", "quantity": 1, "unit": "gallon" },
+      { "item": "Eggs", "quantity": 1, "unit": "dozen" },
+      { "item": "Chicken", "quantity": 2, "unit": "lbs" },
+      { "item": "Meat", "quantity": 1, "unit": "lbs" },
+      { "item": "Tomato", "quantity": 2, "unit": "lbs" },
+      { "item": "Oil", "quantity": 1, "unit": "liter" },
+      { "item": "Rice", "quantity": 5, "unit": "kg" },
+      { "item": "Sugar", "quantity": 2, "unit": "kg" },
+      { "item": "Salt", "quantity": 1, "unit": "kg" },
+      { "item": "Butter", "quantity": 1, "unit": "pack" },
+      { "item": "Juice", "quantity": 2, "unit": "bottles" },
+      { "item": "Cereal", "quantity": 3, "unit": "packs" }
+    ],
+    
+    "personalCare": [
+      { "item": "Toothpaste", "quantity": 2, "unit": "packs" },
+      { "item": "Shampoo", "quantity": 1, "unit": "bottle" },
+      { "item": "Soap", "quantity": 3, "unit": "bars" },
+      { "item": "Toilet Paper", "quantity": 1, "unit": "pack" },
+      { "item": "Face Wash", "quantity": 1, "unit": "tube" },
+      { "item": "Perfume", "quantity": 1, "unit": "bottle" },
+      { "item": "Lotion", "quantity": 1, "unit": "bottle" },
+      { "item": "Hand Sanitizer", "quantity": 2, "unit": "bottles" },
+      { "item": "Face Cream", "quantity": 1, "unit": "jar" },
+      { "item": "Comb", "quantity": 1, "unit": "piece" }
+    ],
+    
+    "householdItems": [
+      { "item": "Paper Towels", "quantity": 4, "unit": "rolls" },
+      { "item": "Laundry Detergent", "quantity": 1, "unit": "container" },
+      { "item": "Trash Bags", "quantity": 2, "unit": "boxes" },
+      { "item": "Batteries", "quantity": 1, "unit": "pack" },
+      { "item": "Dish Soap", "quantity": 1, "unit": "bottle" },
+      { "item": "Light Bulbs", "quantity": 6, "unit": "pieces" },
+      { "item": "Tissues", "quantity": 3, "unit": "boxes" },
+      { "item": "Floor Cleaner", "quantity": 1, "unit": "bottle" },
+      { "item": "Room Freshener", "quantity": 2, "unit": "sprays" },
+      { "item": "Mop", "quantity": 1, "unit": "piece" }
+    ],
+    
+    "electronics": [
+      { "item": "Earphones", "quantity": 1, "unit": "piece" },
+      { "item": "Charger", "quantity": 1, "unit": "piece" },
+      { "item": "USB Cable", "quantity": 2, "unit": "pieces" },
+      { "item": "Power Bank", "quantity": 1, "unit": "piece" },
+      { "item": "Bluetooth Speaker", "quantity": 1, "unit": "piece" },
+      { "item": "Keyboard", "quantity": 1, "unit": "piece" },
+      { "item": "Mouse", "quantity": 1, "unit": "piece" },
+      { "item": "Laptop Stand", "quantity": 1, "unit": "piece" },
+      { "item": "HDMI Cable", "quantity": 1, "unit": "piece" },
+      { "item": "Pen Drive", "quantity": 1, "unit": "piece" }
+    ],
+    
+    "vegetables": [
+      { "item": "Potato", "quantity": 2, "unit": "kg" },
+      { "item": "Onion", "quantity": 1, "unit": "kg" },
+      { "item": "Carrot", "quantity": 2, "unit": "kg" },
+      { "item": "Beans", "quantity": 1, "unit": "kg" },
+      { "item": "Cabbage", "quantity": 1, "unit": "piece" },
+      { "item": "Cauliflower", "quantity": 1, "unit": "piece" },
+      { "item": "Brinjal", "quantity": 1, "unit": "kg" },
+      { "item": "Beetroot", "quantity": 1, "unit": "kg" },
+      { "item": "Ladies Finger", "quantity": 1, "unit": "kg" },
+      { "item": "Cucumber", "quantity": 1, "unit": "kg" },
+      { "item": "Spinach", "quantity": 1, "unit": "bunch" },
+      { "item": "Green Chilli", "quantity": 0.25, "unit": "kg" },
+      { "item": "Coriander", "quantity": 1, "unit": "bunch" },
+      { "item": "Mint", "quantity": 1, "unit": "bunch" },
+      { "item": "Pumpkin", "quantity": 1, "unit": "piece" }
+    ],
+    
+    "beverages": [
+      { "item": "Coke", "quantity": 2, "unit": "bottles" },
+      { "item": "Pepsi", "quantity": 2, "unit": "bottles" },
+      { "item": "Sprite", "quantity": 2, "unit": "bottles" },
+      { "item": "Fanta", "quantity": 2, "unit": "bottles" },
+      { "item": "Coffee", "quantity": 1, "unit": "pack" },
+      { "item": "Tea", "quantity": 1, "unit": "pack" },
+      { "item": "Milkshake", "quantity": 1, "unit": "bottle" },
+      { "item": "Lemonade", "quantity": 1, "unit": "bottle" },
+      { "item": "Energy Drink", "quantity": 1, "unit": "can" },
+      { "item": "Water Bottle", "quantity": 5, "unit": "liters" }
+    ]
+  }
+}
